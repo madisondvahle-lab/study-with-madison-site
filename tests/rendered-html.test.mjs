@@ -61,6 +61,16 @@ test("server-renders the terms of service with the beta pass terms", async () =>
   );
 });
 
+test("server-renders the beta page with checkout closed", async () => {
+  const response = await render("/beta");
+  assert.equal(response.status, 200);
+
+  const html = await response.text();
+  assert.match(html, /Limited to <strong>75(?:<!-- -->)? seats<\/strong> for the founding beta\./);
+  assert.match(html, /<button class="button beta-disabled-button" type="button" disabled/);
+  assert.doesNotMatch(html, /buy\.stripe\.com/);
+});
+
 test("keeps the starter loading skeleton removed", async () => {
   await assert.rejects(access(new URL("app/_sites-preview", templateRoot)));
   await assert.rejects(access(new URL("public/_sites-preview", templateRoot)));

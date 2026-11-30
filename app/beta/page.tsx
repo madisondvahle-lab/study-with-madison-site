@@ -5,6 +5,11 @@ import "./beta.css";
 
 const portalSignIn = "https://madisondvahle-lab.github.io/nclex-success-center/student-login.html";
 
+const checkoutUrl = "https://buy.stripe.com/6oU4gAdkm2QB6d0czpao80s";
+// Checkout stays off until the live payment link is activated.
+const checkoutEnabled = false;
+const seatCap = 75;
+
 export const metadata: Metadata = {
   title: "NCLEX Success Center Beta Pass | Study With Madison",
   description:
@@ -66,10 +71,17 @@ export default function BetaPage() {
           <p className="beta-price"><span>$</span>39 <small>one time</small></p>
           <div className="beta-offer-rule" />
           <p className="beta-duration"><strong>60 days</strong> of access from purchase</p>
+          <p className="beta-seats">Limited to <strong>{seatCap} seats</strong> for the founding beta.</p>
           <p className="beta-offer-copy">A discounted first release for students who want to help shape the study experience.</p>
-          <button className="button beta-disabled-button" type="button" disabled aria-disabled="true">
-            Enrollment opening soon
-          </button>
+          {checkoutEnabled ? (
+            <a className="button beta-checkout-button" href={checkoutUrl} rel="noopener">
+              Get the beta pass
+            </a>
+          ) : (
+            <button className="button beta-disabled-button" type="button" disabled aria-disabled="true">
+              Enrollment opening soon
+            </button>
+          )}
           <p className="beta-checkout-note">Checkout is not open yet. Your card will not be charged from this page.</p>
         </aside>
       </section>

@@ -17,7 +17,10 @@
 .beta-offer-rule { height:1px; margin:25px 0 20px; background:#d9e2df; }
 .beta-duration { margin:0; color:#527087; line-height:1.6; }
 .beta-duration strong { color:var(--ink); }
+.beta-seats { margin:10px 0 0; color:#527087; font-size:.86rem; line-height:1.55; }
+.beta-seats strong { color:var(--ink); }
 .beta-offer-copy { margin:18px 0 23px; color:#527087; font-size:.9rem; line-height:1.65; }
+.beta-checkout-button { width:100%; justify-content:center; text-align:center; }
 .beta-disabled-button { width:100%; justify-content:center; border:0; background:#9caab3; cursor:not-allowed; transform:none!important; }
 .beta-disabled-button:disabled { color:#fff; opacity:1; }
 .beta-checkout-note { margin:13px 0 0; color:#687d8a; font-size:.73rem; line-height:1.5; text-align:center; }
