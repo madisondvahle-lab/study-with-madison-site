@@ -68,6 +68,7 @@ export default function TermsOfServicePage() {
       <section>
         <h2>NCLEX Beta Pass</h2>
         <p>The NCLEX Beta Pass is a one-time purchase of $39.00 (USD) that gives the buyer 60 days of access to the NCLEX Success Center portal, beginning on the date of purchase. The pass does not renew automatically and no further charge is made when the 60 days end. Access ends automatically at the end of the 60-day period.</p>
+        <p>Enrollment in the founding beta is limited to 75 passes.</p>
         <p>The pass is for the individual purchaser only. It is non-transferable and may not be shared, resold, or used by anyone else.</p>
         <p><strong>Refunds.</strong> A full refund is available on request within 7 days of purchase, provided the buyer has completed no more than one activity in the portal, counting QBank practice sessions and CAT exams together. If the buyer has completed two or more total activities, the purchase is not eligible for a refund. After 7 days, the purchase is not refundable.</p>
         <p>Refunds are processed manually. To request a refund, email <a href={`mailto:${strategySupportEmail}`}>{strategySupportEmail}</a> from the address used at purchase. If a refund is issued, our team will manually end the buyer&apos;s Beta Pass access grant. Ending the grant removes Beta Pass access; it does not close the buyer&apos;s account.</p>

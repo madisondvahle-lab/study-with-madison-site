@@ -52,6 +52,7 @@ test("server-renders the terms of service with the beta pass terms", async () =>
   assert.match(html, /<h2>NCLEX Beta Pass<\/h2>/);
   assert.match(html, /one-time purchase of \$39\.00 \(USD\)/);
   assert.match(html, /no more than one activity in the portal/);
+  assert.match(html, /Enrollment in the founding beta is limited to 75 passes\./);
   assert.match(html, /support@studywithmadison\.com/);
   assert.match(html, /manually end the buyer's Beta Pass access grant/);
   assert.match(html, /does not close the buyer's account/);
