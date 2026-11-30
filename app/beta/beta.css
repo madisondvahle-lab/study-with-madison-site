@@ -43,8 +43,9 @@
 .beta-footer { display:flex; align-items:center; justify-content:space-between; gap:24px; padding:28px clamp(24px,5vw,78px); border-top:1px solid #e8ece9; }
 .beta-footer>p { margin:0; color:#667f8e; font-size:.76rem; }
 .beta-footer>div { display:flex; gap:20px; font-size:.8rem; font-weight:600; }
-@media (max-width:900px) {
-  .beta-hero { grid-template-columns:1fr minmax(260px,.72fr); gap:38px; padding-left:6vw; padding-right:6vw; }
+@media (max-width:1100px) {
+  .beta-hero { grid-template-columns:1fr; gap:38px; padding-left:6vw; padding-right:6vw; background:var(--cream); }
+  .beta-offer { max-width:520px; width:100%; margin:4px auto 0; }
   .beta-hero h1 { font-size:clamp(3rem,7vw,5rem); }
   .beta-nav-links { gap:16px; }
 }
