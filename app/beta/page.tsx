@@ -6,8 +6,7 @@ import "./beta.css";
 const portalSignIn = "https://madisondvahle-lab.github.io/nclex-success-center/student-login.html";
 
 const checkoutUrl = "https://buy.stripe.com/6oU4gAdkm2QB6d0czpao80s";
-// Checkout stays off until the live payment link is activated.
-const checkoutEnabled = false;
+const checkoutEnabled = true;
 const seatCap = 75;
 
 export const metadata: Metadata = {
@@ -82,7 +81,11 @@ export default function BetaPage() {
               Enrollment opening soon
             </button>
           )}
-          <p className="beta-checkout-note">Checkout is not open yet. Your card will not be charged from this page.</p>
+          {checkoutEnabled ? (
+            <p className="beta-checkout-note">Secure checkout through Stripe. Sign-in details arrive by email right after purchase.</p>
+          ) : (
+            <p className="beta-checkout-note">Checkout is not open yet. Your card will not be charged from this page.</p>
+          )}
         </aside>
       </section>
 

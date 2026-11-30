@@ -62,14 +62,19 @@ test("server-renders the terms of service with the beta pass terms", async () =>
   );
 });
 
-test("server-renders the beta page with checkout closed", async () => {
+test("server-renders the beta page with checkout open", async () => {
   const response = await render("/beta");
   assert.equal(response.status, 200);
 
   const html = await response.text();
   assert.match(html, /Limited to <strong>75(?:<!-- -->)? seats<\/strong> for the founding beta\./);
-  assert.match(html, /<button class="button beta-disabled-button" type="button" disabled/);
-  assert.doesNotMatch(html, /buy\.stripe\.com/);
+  assert.match(
+    html,
+    /<a class="button beta-checkout-button" href="https:\/\/buy\.stripe\.com\/6oU4gAdkm2QB6d0czpao80s" rel="noopener">/,
+  );
+  assert.match(html, /Secure checkout through Stripe\./);
+  assert.doesNotMatch(html, /Enrollment opening soon/);
+  assert.doesNotMatch(html, /Checkout is not open yet/);
 });
 
 test("keeps the starter loading skeleton removed", async () => {
