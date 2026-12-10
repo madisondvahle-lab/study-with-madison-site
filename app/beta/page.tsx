@@ -126,7 +126,6 @@ export default function BetaPage() {
       <section className="beta-bottom-cta">
         <p className="eyebrow">Preparing for your next step</p>
         <h2>Make your practice time <em>count.</em></h2>
-        <p>Enrollment details and checkout will be posted here when the beta is ready to open.</p>
         <a className="text-link" href="mailto:support@studywithmadison.com">Ask a question about the beta <span>→</span></a>
       </section>
 
