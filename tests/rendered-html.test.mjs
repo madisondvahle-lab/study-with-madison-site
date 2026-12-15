@@ -75,6 +75,21 @@ test("server-renders the beta page with checkout open", async () => {
   assert.match(html, /Secure checkout through Stripe\./);
   assert.doesNotMatch(html, /Enrollment opening soon/);
   assert.doesNotMatch(html, /Checkout is not open yet/);
+  assert.doesNotMatch(html, /Enrollment details and checkout will be posted here/);
+  assert.doesNotMatch(html, /Sign-in details arrive by email right after purchase/);
+  assert.match(html, /watch your email for access instructions/);
+  assert.match(html, /no more than one total activity/);
+  assert.match(html, /No automatic renewal/);
+});
+
+test("server-renders FAQ with current Beta Pass information", async () => {
+  const response = await render("/faq");
+  assert.equal(response.status, 200);
+  const html = await response.text();
+  assert.match(html, /founding Beta Pass/);
+  assert.match(html, /does not require a tutoring purchase or Beta Pass/);
+  assert.doesNotMatch(html, /no launch date is promised/);
+  assert.doesNotMatch(html, /adaptive CAT tools that are still in development/);
 });
 
 test("keeps the starter loading skeleton removed", async () => {

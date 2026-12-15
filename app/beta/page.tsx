@@ -25,12 +25,12 @@ export const metadata: Metadata = {
 
 const included = [
   {
-    title: "700+ active NCLEX questions",
+    title: "900+ active NCLEX questions",
     text: "Practice across nursing content areas with questions built for application and clinical judgment.",
   },
   {
     title: "QBank practice and CAT-style exams",
-    text: "Choose focused practice or take a longer adaptive assessment as part of your preparation.",
+    text: "Choose focused practice or use the CAT-style assessments available during the beta.",
   },
   {
     title: "Performance feedback",
@@ -82,10 +82,11 @@ export default function BetaPage() {
             </button>
           )}
           {checkoutEnabled ? (
-            <p className="beta-checkout-note">Secure checkout through Stripe. Sign-in details arrive by email right after purchase.</p>
+            <p className="beta-checkout-note">Secure checkout through Stripe. Use the email address you want associated with your portal account. After purchase, watch your email for access instructions.</p>
           ) : (
             <p className="beta-checkout-note">Checkout is not open yet. Your card will not be charged from this page.</p>
           )}
+          <p className="beta-checkout-note">One-time payment. No automatic renewal. A full refund is available on request within 7 days of purchase if you have completed no more than one total activity (QBank practice sessions and CAT exams combined). See the <Link href="/terms-of-service">Terms of Service</Link> for details.</p>
         </aside>
       </section>
 
@@ -126,7 +127,10 @@ export default function BetaPage() {
       <section className="beta-bottom-cta">
         <p className="eyebrow">Preparing for your next step</p>
         <h2>Make your practice time <em>count.</em></h2>
-        <p>Enrollment details and checkout will be posted here when the beta is ready to open.</p>
+        <p>Get 60 days of NCLEX practice for a one-time payment of $39. No subscription or automatic renewal.</p>
+        {checkoutEnabled && (
+          <a className="button beta-checkout-button" href={checkoutUrl} rel="noopener">Get the beta pass</a>
+        )}
         <a className="text-link" href="mailto:support@studywithmadison.com">Ask a question about the beta <span>→</span></a>
       </section>
 

@@ -173,17 +173,17 @@ const categories: FaqCategory[] = [
       {
         id: "practice-exams",
         question: "Are practice exams or an adaptive CAT included?",
-        answer: <p>Complete Support includes 24 private coaching hours plus one 3-hour Live CAT: 27 total live hours. Madison personally provides CAT booking instructions after purchase; access is not delivered automatically. Post-CAT review takes place within the 24 coaching hours. Other programs do not include a Live CAT, but Madison can review external CAT and readiness results you already have. Previously purchased packages keep their original CAT and coaching entitlements. The separate proprietary question bank and self-service adaptive CAT system are still in development; access to those tools is not included, and no launch date is promised.</p>,
+        answer: <p>Complete Support includes 24 private coaching hours plus one 3-hour Live CAT: 27 total live hours. Madison personally provides CAT booking instructions after purchase; access is not delivered automatically. Post-CAT review takes place within the 24 coaching hours. Other programs do not include a Live CAT, but Madison can review external CAT and readiness results you already have. Previously purchased packages keep their original CAT and coaching entitlements. The NCLEX Success Center offers a separate founding Beta Pass for self-guided QBank practice, available CAT-style assessments, and performance feedback. The Beta Pass does not include live CAT appointments or private tutoring.</p>,
       },
       {
         id: "student-resources",
         question: "How do I access the NCLEX Success Center and private study resources?",
-        answer: <p>Private educational resources are provided according to your individual needs and the services you have purchased. They may include supplemental study guides, NCLEX cheat sheets, remediation materials, practice questions, clinical judgment exercises, and personalized recommendations or assignments. Materials are shared individually through existing student communications or the learning portal, as applicable. Access is not promised automatically after purchase. Current students can use the existing <a href="https://madisondvahle-lab.github.io/nclex-success-center/student-login.html">student sign-in</a> with the email they use for tutoring.</p>,
+        answer: <p>Private educational resources are provided according to your individual needs and the services you have purchased. They may include supplemental study guides, NCLEX cheat sheets, remediation materials, practice questions, clinical judgment exercises, and personalized recommendations or assignments. Materials are shared individually through existing student communications or the learning portal, as applicable. Tutoring resources are provided according to the purchased service. Current students can use the existing <a href="https://madisondvahle-lab.github.io/nclex-success-center/student-login.html">student sign-in</a> with the email they use for tutoring. You do not need to purchase tutoring to access the NCLEX Success Center: the founding Beta Pass provides 60 days of self-study access for a one-time payment of $39.</p>,
       },
       {
         id: "free-readiness-check",
         question: "Can I use the free readiness check without purchasing tutoring?",
-        answer: <p>Yes. The <a href="https://madisondvahle-lab.github.io/nclex-success-center/free-readiness-check.html">free NCLEX readiness check</a> is publicly available and does not require a tutoring purchase. It is separate from the proprietary question bank and adaptive CAT tools that are still in development.</p>,
+        answer: <p>Yes. The <a href="https://madisondvahle-lab.github.io/nclex-success-center/free-readiness-check.html">free NCLEX readiness check</a> is publicly available and does not require a tutoring purchase or Beta Pass. It is separate from the practice questions and assessments available through the NCLEX Success Center.</p>,
       },
     ],
   },
