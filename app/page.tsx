@@ -64,18 +64,19 @@ export default function Home() {
 
       <section className="intensive home-beta-promo" aria-labelledby="home-beta-title">
         <div>
-          <p className="eyebrow light">Now open · Founding beta</p>
-          <h2 id="home-beta-title">A new way to prep for the NCLEX.</h2>
-          <p>Meet the NCLEX Success Center: self-study QBank practice, CAT-style assessments, and performance feedback to help you see what to work on next.</p>
-          <a className="button button-light" href="/beta">Explore the Beta Pass</a>
+          <p className="eyebrow light">Introducing the NCLEX Success Center</p>
+          <h2 id="home-beta-title">More than a QBank. Know what to study next.</h2>
+          <p>Practice independently with NCLEX-style questions, CAT-style adaptive assessments, detailed rationales, and performance feedback to guide your next study session.</p>
+          <p>Special founding beta pricing. No recurring subscription.</p>
+          <a className="button button-light" href="/beta">Explore the NCLEX Success Center</a>
         </div>
         <div>
           <ul>
-            <li><span>700+</span> NCLEX practice questions</li>
-            <li><span>CAT</span> style assessments and practice</li>
+            <li><span>900+</span> NCLEX practice questions</li>
+            <li><span>CAT</span> adaptive assessments</li>
             <li><span>$39</span> one-time for 60 days of access</li>
-            <li><span>75</span> founding passes available</li>
-            <li><span>Self-study</span> no tutoring or live classes included</li>
+            <li><span>75</span> passes in the founding beta</li>
+            <li><span>Self-study</span> no tutoring purchase required</li>
           </ul>
         </div>
       </section>
