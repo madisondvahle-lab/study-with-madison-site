@@ -25,7 +25,7 @@ export const metadata: Metadata = {
 
 const included = [
   {
-    title: "700+ active NCLEX questions",
+    title: "900+ active NCLEX questions",
     text: "Practice across nursing content areas with questions built for application and clinical judgment.",
   },
   {
