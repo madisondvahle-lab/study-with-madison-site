@@ -62,6 +62,25 @@ export default function Home() {
         <div><span>NCLEX strategy</span><span>HESI / TEAS prep</span><span>Exam preparation</span><span>Clinical judgment</span></div>
       </section>
 
+      <section className="intensive home-beta-promo" aria-labelledby="home-beta-title">
+        <div>
+          <p className="eyebrow light">Introducing the NCLEX Success Center</p>
+          <h2 id="home-beta-title">More than a QBank. Know what to study next.</h2>
+          <p>Practice independently with NCLEX-style questions, CAT-style adaptive assessments, detailed rationales, and performance feedback to guide your next study session.</p>
+          <p>Special founding beta pricing. No recurring subscription.</p>
+          <a className="button button-light" href="/beta">Explore the NCLEX Success Center</a>
+        </div>
+        <div>
+          <ul>
+            <li><span>900+</span> NCLEX practice questions</li>
+            <li><span>CAT</span> adaptive assessments</li>
+            <li><span>$39</span> one-time for 60 days of access</li>
+            <li><span>75</span> passes in the founding beta</li>
+            <li><span>Self-study</span> no tutoring purchase required</li>
+          </ul>
+        </div>
+      </section>
+
       <section className="blog-preview" aria-labelledby="blog-title">
         <div><p className="eyebrow">From the blog</p><h2 id="blog-title">Less overwhelm.<br /><em>More strategy.</em></h2><p>Practical NCLEX study guidance for the moments you are tempted to buy one more resource instead of making a clear plan.</p><a className="text-link" href="/blog">Visit the blog <span>→</span></a></div>
         <article className="featured-post"><p className="post-label">Featured article · 7 min read</p><h3>You Don&apos;t Need Another Q Bank — You Need a Plan.</h3><p>More questions are not automatically the answer. Learn how to turn the study tools you already have into a plan that actually moves you forward.</p><a className="button" href="/blog">Read the article <span>→</span></a></article>
