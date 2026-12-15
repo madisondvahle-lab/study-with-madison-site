@@ -6,6 +6,7 @@ const links = [
   { href: "#how-it-works", label: "How It Works" },
   { href: "#services", label: "Tutoring" },
   { href: "#nclex-coaching", label: "NCLEX Coaching" },
+  { href: "/beta", label: "NCLEX QBank" },
   { href: "/faq", label: "FAQ" },
   { href: "/blog", label: "Blog" },
   { href: "/contact", label: "Contact" },
